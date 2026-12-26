@@ -2,7 +2,8 @@
 <h1 align="center">MOHE · Network Management</h1>
 <p align="center"><strong>One desk, different routes.</strong><br>Your Network. Your Rules.</p>
 <p align="center">
-  <a href="https://www.mohenet.com/download-info/"><strong>Download for Windows</strong></a> ·
+  <a href="https://www.mohenet.com/download-info/"><strong>Official download mirrors</strong></a> ·
+  <a href="https://github.com/liangchunyin012-code/mohe-network-management/releases/tag/v1.0.0-seq23"><strong>GitHub Release</strong></a> ·
   <a href="https://www.mohenet.com/">Official website</a> ·
   <a href="README.zh-CN.md">简体中文</a>
 </p>
@@ -10,6 +11,31 @@
 
 <p align="center"><a href="https://www.mohenet.com/product-100/en-homeSection.webp"><img src="https://www.mohenet.com/product-100/en-homeSection.webp" alt="MOHE Windows network overview — product UI preview" width="820"></a></p>
 <p align="center"><sub>Interface preview rendered from MOHE’s client source using sample data; not a live Windows capture.</sub></p>
+
+## Download MOHE 1.0.0 for Windows
+
+<div align="center">
+
+| | |
+|:--|:--|
+| **[Download English installer ↗](https://github.com/liangchunyin012-code/mohe-network-management/releases/download/v1.0.0-seq23/MOHE_Setup_Global_x64.exe)** | **[下载简体中文安装包 ↗](https://github.com/liangchunyin012-code/mohe-network-management/releases/download/v1.0.0-seq23/MOHE_Setup_Asia_x64.exe)** |
+| Windows 10/11 x64 · 52.4 MiB | Windows 10/11 x64 · 52.4 MiB |
+
+**[Release notes and all verified files](https://github.com/liangchunyin012-code/mohe-network-management/releases/tag/v1.0.0-seq23)** · [Official download mirrors](https://www.mohenet.com/download-info/)
+
+</div>
+
+### Install and try it free
+
+1. Download the installer for your language and follow the setup wizard.
+2. Open MOHE; import a compatible network connection you are authorized to use.
+3. Choose two applications, assign their routes, turn on routing and test their connection independently. You can start with the Free edition without purchasing a membership.
+
+[Quick-start instructions](QUICKSTART.md) · [Troubleshooting](https://www.mohenet.com/help/)
+
+Want to check your file? Download [SHA256SUMS.txt](https://github.com/liangchunyin012-code/mohe-network-management/releases/download/v1.0.0-seq23/SHA256SUMS.txt) from the same release and compare its matching value with the output of `Get-FileHash .\MOHE_Setup_Global_x64.exe -Algorithm SHA256` in PowerShell. The update-offer signatures are publisher-signed metadata, not Windows Authenticode certificates.
+
+The release also includes [Mihomo corresponding source](https://github.com/liangchunyin012-code/mohe-network-management/releases/download/v1.0.0-seq23/Mihomo_Source.zip) and [third-party licenses](https://github.com/liangchunyin012-code/mohe-network-management/releases/download/v1.0.0-seq23/MOHE_1_0_0_Licenses.zip). The commercial MOHE application itself is proprietary.
 
 ## Three tools. One network workspace.
 
@@ -41,7 +67,7 @@ Manage separate Wi-Fi networks and assign network exits using a compatible OpenW
 
 | Step | Action |
 | --- | --- |
-| 1 | [Download MOHE for Windows](https://www.mohenet.com/download-info/) from the official site. |
+| 1 | [Download MOHE from GitHub](https://github.com/liangchunyin012-code/mohe-network-management/releases/download/v1.0.0-seq23/MOHE_Setup_Global_x64.exe) or the [official download mirrors](https://www.mohenet.com/download-info/). |
 | 2 | Install and launch MOHE; add your own compatible network exit. |
 | 3 | Pick an application, assign a route and enable routing. Check its connection status. |
 
