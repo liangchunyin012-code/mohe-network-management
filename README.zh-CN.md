@@ -2,7 +2,8 @@
 <h1 align="center">MOHE 魔盒 · 网络管理</h1>
 <p align="center"><strong>不同工作，各有各的网络出口。</strong><br>让网络流向，由你掌控。</p>
 <p align="center">
-  <a href="https://www.mohenet.com/zh/download-info/"><strong>免费下载 Windows 版</strong></a> ·
+  <a href="https://www.mohenet.com/zh/download-info/"><strong>官网下载及镜像</strong></a> ·
+  <a href="https://github.com/liangchunyin012-code/mohe-network-management/releases/tag/v1.0.0-seq23"><strong>GitHub 正式发行</strong></a> ·
   <a href="https://www.mohenet.com/zh/">官方网站</a> ·
   <a href="README.md">English</a>
 </p>
@@ -10,6 +11,31 @@
 
 <p align="center"><a href="https://www.mohenet.com/product-100/zh-homeSection.webp"><img src="https://www.mohenet.com/product-100/zh-homeSection.webp" alt="MOHE 魔盒网络总览界面预览" width="820"></a></p>
 <p align="center"><sub>以下为客户端源码渲染的示例界面，使用示例数据，非 Windows 实机截图。</sub></p>
+
+## 直接下载魔盒 1.0.0 Windows 版
+
+<div align="center">
+
+| | |
+|:--|:--|
+| **[免费下载简体中文版 ↗](https://github.com/liangchunyin012-code/mohe-network-management/releases/download/v1.0.0-seq23/MOHE_Setup_Asia_x64.exe)** | **[Download English installer ↗](https://github.com/liangchunyin012-code/mohe-network-management/releases/download/v1.0.0-seq23/MOHE_Setup_Global_x64.exe)** |
+| Windows 10/11 x64 · 52.4 MiB | Windows 10/11 x64 · 52.4 MiB |
+
+**[查看完整发行与校验文件](https://github.com/liangchunyin012-code/mohe-network-management/releases/tag/v1.0.0-seq23)** · [官网及香港下载镜像](https://www.mohenet.com/zh/download-info/)
+
+</div>
+
+### 不用懂专业术语，三步免费试用
+
+1. 选择语言下载安装包，按安装向导提示安装。
+2. 打开魔盒，添加你已有的合法授权网络连接。
+3. 选择应用、分配网络出口、开启分流，再检查每个应用实际连接。免费版无需购买会员即可分流两个应用。
+
+[快速上手](QUICKSTART.zh-CN.md) · [帮助与故障排查](https://www.mohenet.com/zh/help/)
+
+需要核对安装包完整性？下载 [SHA256SUMS.txt](https://github.com/liangchunyin012-code/mohe-network-management/releases/download/v1.0.0-seq23/SHA256SUMS.txt)，在 PowerShell 运行 `Get-FileHash .\MOHE_Setup_Asia_x64.exe -Algorithm SHA256`，与文件中对应的哈希比对。更新签名文件是发布方签名元数据，不是 Windows Authenticode 证书。
+
+发行同时提供 [Mihomo 对应源码](https://github.com/liangchunyin012-code/mohe-network-management/releases/download/v1.0.0-seq23/Mihomo_Source.zip) 和 [第三方许可证](https://github.com/liangchunyin012-code/mohe-network-management/releases/download/v1.0.0-seq23/MOHE_1_0_0_Licenses.zip)；魔盒商业应用本身并非开源软件。
 
 ## 三大功能，一个网络工作台
 
@@ -41,7 +67,7 @@
 
 | 步骤 | 操作 |
 | --- | --- |
-| 1 | 从[官网下载](https://www.mohenet.com/zh/download-info/) Windows 安装程序。 |
+| 1 | [从 GitHub 直接下载](https://github.com/liangchunyin012-code/mohe-network-management/releases/download/v1.0.0-seq23/MOHE_Setup_Asia_x64.exe)，或使用[官网镜像](https://www.mohenet.com/zh/download-info/)。 |
 | 2 | 安装并启动魔盒，导入自有的兼容节点。 |
 | 3 | 选择应用、分配出口、开启分流，再核对连接状态。 |
 
