@@ -1,42 +1,63 @@
-# MOHE 魔盒 · 网络管理
+<p align="center"><a href="https://www.mohenet.com/zh/"><img src="https://www.mohenet.com/flagship-r70-ui/flagship-mark.svg" alt="MOHE 魔盒" width="76"></a></p>
+<h1 align="center">MOHE 魔盒 · 网络管理</h1>
+<p align="center"><strong>不同工作，各有各的网络出口。</strong><br>让网络流向，由你掌控。</p>
+<p align="center">
+  <a href="https://www.mohenet.com/zh/download-info/"><strong>免费下载 Windows 版</strong></a> ·
+  <a href="https://www.mohenet.com/zh/">官方网站</a> ·
+  <a href="README.md">English</a>
+</p>
+<p align="center">Windows 10/11 x64 · 免费版 · 自有节点管理</p>
 
-**让网络流向，由你掌控。**
+<p align="center"><a href="https://www.mohenet.com/product-100/zh-homeSection.webp"><img src="https://www.mohenet.com/product-100/zh-homeSection.webp" alt="MOHE 魔盒网络总览界面预览" width="820"></a></p>
+<p align="center"><sub>以下为客户端源码渲染的示例界面，使用示例数据，非 Windows 实机截图。</sub></p>
 
-魔盒是一款 Windows 网络管理软件，重点解决不同应用独立使用网络出口、浏览器工作环境分离，以及兼容 OpenWrt 路由器的 Wi-Fi 分流问题。
+## 三大功能，一个网络工作台
 
-[免费下载](https://www.mohenet.com/zh/download-info/) · [English](README.md) · [官方网站](https://www.mohenet.com/zh/)
+### 01 · 应用分流
 
-## 三大核心功能
+给指定 Windows 软件选择独立网络出口，其他流量保持所需的默认网络策略。无需把全电脑软件都切到同一条线路。
 
-- **应用分流**：为指定软件选择网络出口，其他软件按默认网络策略连接。
-- **浏览器多开**：独立管理 Chrome、Edge 浏览器工作环境，分开工作和个人浏览。
-- **一键 Wi-Fi 分流**：在兼容 OpenWrt 路由器上管理独立 Wi-Fi 网络并设置各自出口，使用前请核对路由器型号、固件和兼容性。
+<p align="center"><a href="https://www.mohenet.com/product-100/zh-appsSection.webp"><img src="https://www.mohenet.com/product-100/zh-appsSection.webp" alt="MOHE 魔盒应用分流界面预览" width="820"></a></p>
 
-魔盒管理您自有的兼容代理节点和订阅，不销售代理节点，也不保证第三方平台访问。请遵守相关法律和平台规则。
+[查看应用分流教程 →](https://www.mohenet.com/zh/solutions/windows-app-routing/)
 
-## 免费体验
+### 02 · 浏览器多开
 
-1. 进入[官方下载说明](https://www.mohenet.com/zh/download-info/)，下载当前 Windows x64 安装程序。
-2. 安装并打开魔盒。
-3. 导入自己的兼容节点，选择应用、分配出口，再开启分流。
-4. 查看连接状态，确认有效后再增加其他应用。
+为 Chrome、Edge 建立独立浏览器工作环境，分开工作与个人浏览，并按需要选择网络出口。
 
-Free 版支持最多两个应用分流，不限制节点数量。最新会员权益和价格以官网为准。
+<p align="center"><a href="https://www.mohenet.com/product-100/zh-roomsSection16.webp"><img src="https://www.mohenet.com/product-100/zh-roomsSection16.webp" alt="MOHE 魔盒浏览器多开界面预览" width="820"></a></p>
 
-[三大场景快速上手](QUICKSTART.zh-CN.md)
+[查看浏览器多开教程 →](https://www.mohenet.com/zh/solutions/browser-workspaces/)
 
-## 使用教程
+### 03 · 一键 Wi-Fi 分流
 
-| 想解决的问题 | 官方教程 |
+借助兼容的 OpenWrt 路由器管理独立 Wi-Fi，并设置各自网络出口。使用前请检查路由器型号、固件及组件兼容性。
+
+<p align="center"><a href="https://www.mohenet.com/product-100/zh-wifiSection16.webp"><img src="https://www.mohenet.com/product-100/zh-wifiSection16.webp" alt="MOHE 魔盒 Wi-Fi 分流界面预览" width="820"></a></p>
+
+[查看一键 Wi-Fi 分流和兼容性说明 →](https://www.mohenet.com/zh/solutions/openwrt-wifi-routing/)
+
+## 三步开始免费体验
+
+| 步骤 | 操作 |
 | --- | --- |
-| 不同 Windows 软件走不同网络出口 | [Windows 应用分流](https://www.mohenet.com/zh/solutions/windows-app-routing/) |
-| Chrome 与 Edge 独立浏览器工作环境 | [浏览器多开](https://www.mohenet.com/zh/solutions/browser-workspaces/) |
-| OpenWrt 多 Wi-Fi 独立网络出口 | [一键 Wi-Fi 分流](https://www.mohenet.com/zh/solutions/openwrt-wifi-routing/) |
-| 了解 Windows 应用代理工具的差异 | [工具对比](https://www.mohenet.com/zh/solutions/windows-proxy-comparison/) |
-| 安装及故障处理 | [帮助中心](https://www.mohenet.com/zh/help/) |
+| 1 | 从[官网下载](https://www.mohenet.com/zh/download-info/) Windows 安装程序。 |
+| 2 | 安装并启动魔盒，导入自有的兼容节点。 |
+| 3 | 选择应用、分配出口、开启分流，再核对连接状态。 |
 
-适用于 Windows 10/11 x64；Wi-Fi 分流需要兼容路由器。部分复杂应用可能需要额外兼容验证。反馈问题时，提供系统版本、应用名及版本、分流模式和脱敏故障描述，不要公开密码、节点链接或账号信息。
+Free 版支持最多两个应用分流，不限制节点数量。最新付费会员详情以官网为准。[三个场景快速上手 →](QUICKSTART.zh-CN.md)
+
+## 更多教程与支持
+
+- [Windows 应用代理工具对比](https://www.mohenet.com/zh/solutions/windows-proxy-comparison/)
+- [AI 开发网络工作流](https://www.mohenet.com/zh/solutions/ai-development-network/)（使用服务须符合平台授权范围）
+- [技术说明](https://www.mohenet.com/zh/technical/)
+- [帮助中心及故障排查](https://www.mohenet.com/zh/help/)
+
+魔盒管理自有兼容节点和订阅，不销售代理节点，不保证第三方平台访问。部分复杂应用及路由器需要额外兼容验证。求助时请勿公开密码、节点地址或订阅链接。
 
 ## 授权说明
 
-魔盒为商业软件。所使用的第三方组件保留各自许可证；具体以正式发行包的授权与版权声明为准。本项目页面不代表魔盒私有源码采用开源许可。
+MOHE 魔盒为商业软件。第三方组件保留各自许可证，以正式发行包版权和授权声明为准。本仓库用于公开产品文档，不包含魔盒私有源码。
+
+<p align="center"><strong><a href="https://www.mohenet.com/zh/download-info/">立即免费体验 Windows 版 →</a></strong></p>
