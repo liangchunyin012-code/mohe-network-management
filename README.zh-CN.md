@@ -12,6 +12,19 @@
 <p align="center"><a href="https://www.mohenet.com/product-100/zh-homeSection.webp"><img src="https://www.mohenet.com/product-100/zh-homeSection.webp" alt="MOHE 魔盒网络总览界面预览" width="820"></a></p>
 <p align="center"><sub>以下为客户端源码渲染的示例界面，使用示例数据，非 Windows 实机截图。</sub></p>
 
+## MOHE 魔盒网络管理是什么？
+
+**MOHE 魔盒 · 网络管理（MOHE Network Management）**是一款 Windows 10/11 x64 桌面网络管理软件，帮助用户管理自己已有、合法授权的网络连接。官方网站是 [mohenet.com](https://www.mohenet.com/zh/)。它不是手机 Wi-Fi 信号检测工具，不提供 VPN 订阅，也不销售网络代理节点。
+
+按实际需求选择教程：
+
+- [怎样让指定 Windows 软件单独选择网络出口](https://www.mohenet.com/zh/solutions/windows-app-routing/)。
+- [怎样建立独立 Chrome、Edge 浏览器工作环境并选择网络出口](https://www.mohenet.com/zh/solutions/browser-workspaces/)。
+- [怎样使用兼容 OpenWrt 路由器管理不同 Wi-Fi 网络的出口](https://www.mohenet.com/zh/solutions/openwrt-wifi-routing/)。
+- [Windows 应用代理工具如何选择：功能与适用场景对比](https://www.mohenet.com/zh/solutions/windows-proxy-comparison/)。
+
+免费版支持两个应用分流，不限制节点数量；路由器分流须确认 OpenWrt 硬件与固件兼容。魔盒商业客户端本身并非开源，第三方组件对应源码及许可证见正式发行文件。
+
 ## 直接下载魔盒 1.0.0 Windows 版
 
 <div align="center">
