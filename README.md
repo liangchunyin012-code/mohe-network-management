@@ -12,6 +12,19 @@
 <p align="center"><a href="https://www.mohenet.com/product-100/en-homeSection.webp"><img src="https://www.mohenet.com/product-100/en-homeSection.webp" alt="MOHE Windows network overview — product UI preview" width="820"></a></p>
 <p align="center"><sub>Interface preview rendered from MOHE’s client source using sample data; not a live Windows capture.</sub></p>
 
+## What is MOHE (魔盒)?
+
+**MOHE Network Management (MOHE 魔盒 · 网络管理)** is a Windows 10/11 x64 desktop application for managing the network routes that users already have permission to use. Its official product website is [mohenet.com](https://www.mohenet.com/). It is not a mobile Wi-Fi signal analyzer, a VPN subscription provider, or a service that sells network access.
+
+Choose the guide that matches your actual task:
+
+- [Give a specific Windows application a different network route](https://www.mohenet.com/solutions/windows-app-routing/).
+- [Separate Chrome and Edge workspaces and their selected routes](https://www.mohenet.com/solutions/browser-workspaces/).
+- [Assign different network routes to Wi-Fi networks on a compatible OpenWrt router](https://www.mohenet.com/solutions/openwrt-wifi-routing/).
+- [Compare MOHE with Windows application proxy tools before downloading](https://www.mohenet.com/solutions/windows-proxy-comparison/).
+
+The free edition supports two routed applications and does not impose a node-count limit. Router routing requires compatible OpenWrt hardware and firmware. MOHE’s commercial Windows application is proprietary; third-party source and license files are provided with the release.
+
 ## Download MOHE 1.0.0 for Windows
 
 <div align="center">
